@@ -1,0 +1,13 @@
+:root {
+  /* Brighter color theme */
+  --theme-color-light: #4ade80; /* bright green */
+  --theme-color-dark: #16a34a; /* darker green for contrast */
+
+  /* Light background colors */
+  --body-bg-1: #ffffff; /* page background */
+  --body-bg-2: #f3f6fb; /* section background */
+
+  /* Main text color (kept variable name for compatibility) */
+  --text-white: #0f172a; /* dark text for light backgrounds */
+  --box-shadow: 0 10px 20px rgba(74, 222, 128, 0.12);
+}

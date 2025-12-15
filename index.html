@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      description="Vinh Tran Portfolio"
+      content="projects done by Vinh Tran, about, and contacts."
+    />
+    <title>Vinh Tran | Personal Portfolio Website</title>
+    <link rel="shortcut icon" type="image/jpg" href="images/vinh.jpg" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,300;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css"> 
+    <link rel="stylesheet" href="style/variables.css" />
+    <link rel="stylesheet" type="text/css" href="style/style.css" />
+    <link rel="stylesheet" type="text/css" href="style/map.css" />
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <header id="header">
+      <div class="logo">
+        <h1>Vinh<span> Tran</span></h1>
+      </div>
+      <div class="menu">
+        <div id="menu_btn">
+          <p onclick="toggleMenu(this);"><i class="fa fa-bars"></i></p>
+        </div>
+        <nav>
+          <ul id="menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="section_1">
+        <div class="part_1">
+          <img src="images/vinh.jpg" alt="Vinh Tran Image" />
+        </div>
+        <div class="part_2">
+          <p>
+            Hello, <span id="visitor"></span><br />
+            My name is <br /><b>Tran Van Vinh</b> <br />And I'm a:
+          </p>
+
+          <div class="typing_part">
+            <p><span class="typing"></span></p>
+          </div>
+
+          <a href="#contact"
+            ><button class="btn">
+              Hire Me <i class="fa fa-arrow-down" id="down"></i></button
+          ></a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="part_1">
+          <h2>About Me</h2>
+        </div>
+        <div class="part_2">
+
+          <div class="info">
+            <h3>I'm Vinh Tran I’m a:</h3>
+            <marquee>
+              Software Engineer
+            </marquee>
+           <p>
+            In my circle, I go by <q>Vinh Tran</q> — a name that reflects the curiosity and problem-solving mindset I bring to software engineering.
+            As a Software Engineer with a strong passion for building scalable applications, I focus on designing, developing, and maintaining efficient systems that deliver real value. With experience across both frontend and backend development, I enjoy turning complex requirements into clean, reliable, and user-friendly solutions.
+            Whether collaborating remotely or working closely with a team in an office environment, I am committed to writing high-quality code and continuously improving my craft.
+            Thanks for visiting my portfolio — I’d be excited to connect and explore how we can build impactful software together, <b><span id="visitor"></span></b>!
+          </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="services">
+        <div class="part_1">
+          <h2>My Services</h2>
+        </div>
+
+        <div class="part_2">
+          <div class="box">
+            <h4>Web & Mobile Development</h4>
+            <p>
+              I create <b>responsive websites</b> and build <b>native mobile apps</b> for Android and iOS using modern frameworks to ensure speed, flexibility, and user appeal.
+            </p>
+          </div>
+        
+          <div class="box">
+            <h4>Frontend & UI Design</h4>
+            <p>
+              I craft <b>user-friendly interfaces</b> with visually engaging themes to optimize user experience and accessibility across platforms.
+            </p>
+          </div>
+        
+          <div class="box">
+            <h4>Backend & System Engineering</h4>
+            <p>
+              I develop <b>robust web applications</b> and management systems integrated with reliable databases to streamline business operations and enhance performance.
+            </p>
+          </div>
+        </div>
+        
+      </section>
+
+      <section id="skills">
+        <div class="part_1">
+          <h2>My Skills</h2>
+        </div>
+
+        <div class="part_2">
+          <div class="info">
+            <h3>My Technical & Creative Expertise:</h3>
+            <p>
+             I am a highly skilled and versatile IT professional with extensive hands-on experience
+             in both software development. 
+             My blend of creative problem-solving and practical skills enables me to deliver 
+             robust solutions and effective support across diverse digital environments. 
+             The shown is a summary of my core competencies:
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="skills">
+              <div class="skill-name">HTML & CSS</div>
+              <div class="skill-bar">
+                <div
+                  class="skill-per"
+                  per="99%"
+                  id="skill"
+                  style="max-width: 99%"
+                ></div>
+              </div>
+
+              <div class="skill-name">JavaScript</div>
+              <div class="skill-bar">
+                <div
+                  class="skill-per"
+                  per="99%"
+                  id="skill"
+                  style="max-width: 99%"
+                ></div>
+              </div>
+
+             
+              <div class="skill-name">WORDPRESS & PHP</div>
+              <div class="skill-bar">
+                <div
+                  class="skill-per"
+                  per="95%"
+                  id="skill"
+                  style="max-width: 95%"
+                ></div>
+              </div>
+
+              <div class="skill-name">SQL & Database Management</div>
+              <div class="skill-bar">
+                <div
+                  class="skill-per"
+                  per="90%"
+                  id="skill"
+                  style="max-width: 90%"
+                ></div>
+              </div>
+              
+             <div class="skill-name">ReactJs & React Native</div>
+              <div class="skill-bar">
+                <div
+                  class="skill-per"
+                  per="85%"
+                  id="skill"
+                  style="max-width: 85%"
+                ></div>
+              </div>
+              
+              <div class="skill-name">Figma</div>
+              <div class="skill-bar">
+                <div
+                  class="skill-per"
+                  per="80%"
+                  id="skill"
+                  style="max-width: 80%"
+                ></div>
+              </div>
+            </div>
+
+            <div class="button">
+              <button class="btn" id="more_btn">
+                More Skills <i class="fa fa-arrow-down" id="down"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="part_3" id="more_card" style="display: none">
+          <div class="card">
+            <div class="skill-name">NextJs</div>
+            <div class="skill-bar">
+              <div
+                class="skill-per"
+                per="80%"
+                id="skill"
+                style="max-width: 80%"
+              ></div>
+            </div>
+
+            <div class="skill-name">Tailwind CSS</div>
+            <div class="skill-bar">
+              <div
+                class="skill-per"
+                per="85%"
+                id="skill"
+                style="max-width: 85%"
+              ></div>
+            </div>
+
+            <div class="skill-name">TypeScript</div>
+            <div class="skill-bar">
+              <div
+                class="skill-per"
+                per="90%"
+                id="skill"
+                style="max-width: 90%"
+              ></div>
+            </div>
+
+            <div class="skill-name">REST API</div>
+            <div class="skill-bar">
+              <div
+                class="skill-per"
+                per="90%"
+                id="skill"
+                style="max-width: 90%"
+              ></div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="part_1">
+          <h2>Contact me</h2>
+        </div>
+
+        <div class="part_2">
+          <div class="info">
+            <h3>Get in Touch</h3>
+            <p>
+              Hi there, <span id="visitor"></span>! I hope you enjoyed the view.
+              If you have any projects or services you'd like to see executed
+              with precision and flair, don't hesitate to reach out. I'll be
+              sure to respond promptly.
+            </p>
+            <p>
+              Even if it's just to say hello, I'd love to hear from you. Let's
+              connect over a cup of coffee! :)
+            </p>
+
+            <ul>
+              <li>
+                <i class="fa fa-user"></i>
+                <h4>Name</h4>
+                <p>Vinh Tran</p>
+              </li>
+              <li>
+                <i class="fa fa-map-marker"></i>
+                <h4>Address</h4>
+                <p>Da Nang, Viet Nam</p>
+              </li>
+              <li>
+                <i class="fa fa-phone"></i>
+                <h4>Phone</h4>
+                <p>+84 123456789</p>
+              </li>
+              <li>
+                <i class="fa fa-envelope"></i>
+                <h4>Email</h4>
+                <p>vinhtranvan314@gmail.com</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact_form">
+            <h3>Say Hello :</h3>
+
+            <form class="cform">
+             
+             <div class="input-data">
+               <input type="text" name="name" required="">
+               <label>Full Name</label>
+               <div class="line"></div>
+             </div>
+             
+              <div class="input-data">
+               <input type="email" name="email" required="">
+               <label>Your Email</label>
+               <div class="line"></div>
+             </div>
+             
+              <div class="input-data">
+               <input type="text" name="subject" required="">
+               <label>The Subject</label>
+               <div class="line"></div>
+             </div>
+             
+              <div class="input-data">
+               <textarea name="msg" required=""></textarea>
+               <label>Your Message</label>
+               <div class="line1"></div>
+             </div>
+             
+              <div class="input-data">
+                <button class="btn send_btn" name="send" type="submit">Send Message <i class="fa fa-arrow-right"></i></button>
+             </div>
+             
+           </form>
+            </div>
+          </div>
+        </div>
+
+        <section id="section_7">
+          <div class="mapouter">
+            <div class="gmap_canvas">
+              <iframe
+                class="gmap_iframe"
+                width="100%"
+                frameborder="0"
+                scrolling="no"
+                marginheight="0"
+                marginwidth="0"
+                src="https://maps.google.com/maps?width=600&amp;height=400&amp;hl=vi&amp;q=Hà Nội, Việt Nam&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
+              ></iframe
+              ><a href="https://www.embedmymap.com/">Embed My Map</a>
+            </div>
+
+          </div>
+        </section>
+      </section>
+      <div id="sidebar">
+        <div id="sidebar_items">
+          <ul>
+            <li>
+              <a
+                target="_blank"
+                ><i class="fa fa-facebook"></i
+              ></a>
+            </li>
+            <li>
+              <a
+                target="_blank"
+                ><i class="fa fa-instagram"></i>
+              </a>
+            </li>
+            <li>
+                ><i class="fa fa-youtube"></i
+              ></a>
+            </li>
+            <li>
+                ><i class="fa fa-linkedin"></i
+              ></a>
+            </li>
+            <li>
+                ><i class="fa fa-github"></i
+              ></a>
+            </li>
+            <li>
+                ><i class="fa fa-whatsapp"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <footer id="footer">
+        <h2>Coded with <i class="fa fa-heart"></i> by Vinh</h2>
+        <p>Vinh Tran | &copy 2025 All rights reserved</p>
+
+        <div id="top">
+          <p>
+            <a href="#section_1"><i class="fa fa-arrow-up"></i></a>
+          </p>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
